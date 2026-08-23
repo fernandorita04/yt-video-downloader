@@ -17,7 +17,7 @@ O sistema baixa o vídeo e o áudio separadamente na melhor qualidade disponíve
 
 ## Tecnologias Utilizadas
 - [Python 3.10+](https://www.python.org/)  
-- [pytubefix](https://pypi.org/project/pytubefix/)  
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp)  
 - [FFmpeg](https://ffmpeg.org/download.html)  
 - [Tkinter](https://docs.python.org/3/library/tkinter.html)  
 
@@ -37,7 +37,7 @@ venv\Scripts\activate      # Windows
 ```
 Instale as dependências:
 ```bash
-pip install pytubefix
+pip install yt-dlp
 ```
 Certifique-se de que o FFmpeg está instalado e configurado no PATH do seu sistema:
 ```bash
