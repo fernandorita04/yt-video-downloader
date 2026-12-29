@@ -4,5 +4,14 @@
 venv/
 .venv/
 env/
+config.json
+build/
+dist/
+build_assets/
+*.spec
 *.mp4
+*.mp3
+*.m4a
+*.webm
+*.part
 temp_*
